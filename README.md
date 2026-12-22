@@ -15,20 +15,27 @@ Cortex includes two types of assistants:
 
 ### Natural Language Commands
 
-Control your assistant using simple text commands in English or Russian.
+Control your assistant using simple text commands in English.
 
 Examples:
 
-- `!build house`
-- `!построй дом`
+- `!build a house`
+- `!build a bridge across the river`
+- `!dig a 7x7 hole`
+- `!gather 10 oak logs`
+- `!bring me a sword`
+- `!place torches`
+- `!dig down`
 - `!follow me`
-- `!следуй за мной`
-- `!mine 32 redstone`
-- `!добудь 32 редстоуна`
-- `!attack zombie`
-- `!защищай`
+- `!protect me`
+- `!attack the zombie`
+- `!hold a sword`
+- `!craft a Create cogwheel`
+- `!craft yourself a crafting table`
+- `!go mining and collect 32 redstone dust`
+- `!build an airship`
 
-You can also stop, resume, or cancel ongoing tasks.
+You can also use commands to stop, resume, or cancel ongoing tasks.
 
 ### Building System
 
